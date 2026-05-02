@@ -1,0 +1,137 @@
+/* أكبر من 1285 */
+@media screen and (min-width: 1286px) {
+  .sec {
+    width: 80%;
+  }
+}
+
+/* من 992 لحد 1285 */
+@media screen and (min-width: 992px) and (max-width: 1286px) {
+  .sec {
+    width: 95%;
+  }
+}
+
+/* أقل من 992 */
+@media screen and (max-width: 991px) {
+  header .navo {
+    width: 95%;
+  }
+
+  .sec {
+    width: 95%;
+  }
+
+  .sec .left-parent .left-parent-img img {
+    height: 50vh;
+  }
+
+  .sec .right-parent .tab-content {
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  .sec .right-parent button.btn {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-bottom: 15px;
+  }
+
+  .sec .right-parent .button-div {
+    margin-top: 15px;
+  }
+
+  .sec .left-parent .prep-div i {
+    font-size: 18px;
+    margin-bottom: 7px;
+  }
+
+  .sec .left-parent .prep-div h3 {
+    font-size: 12px;
+    line-height: 16px;
+    margin-bottom: 5px;
+  }
+
+  .sec .left-parent .prep-div span {
+    font-weight: 400;
+    line-height: 24px;
+  }
+
+  .sec .right-parent .right-title-info h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .sec .right-parent .right-title-info p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+/* أقل من 768 */
+@media screen and (max-width: 768px) {
+  .drop-menu {
+    position: static !important;
+  }
+
+  .navbar {
+    position: static !important;
+  }
+  #navbarSupportedContent {
+    position: absolute !important;
+    top: 100%;
+    left: 0;
+    right: 0;
+    border-top: 2px solid rgb(255, 234, 202);
+    transition: none !important;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+  }
+
+  #navbarSupportedContent ul {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 15px;
+  }
+
+  header .right-header ul li.nav-img {
+    width: auto; 
+    height: auto;
+  }
+
+  header .right-header ul li.nav-img .nav-link {
+    width: 40px; 
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sec .right-parent {
+    padding-bottom: 0;
+  }
+
+  .sec .right-parent .tab-content {
+    height: auto;
+  }
+  header .left-header .left-container-data h2 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  header .left-header .left-container-data span {
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+/* أقل من 576 */
+@media screen and (max-width: 576px) {
+  .sec .right-parent .tab-content {
+    height: auto;
+  }
+}
